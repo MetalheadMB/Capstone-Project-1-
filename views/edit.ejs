@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Blog</title>
+  <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body>
+ 
+ <h2>Edit post</h2>
+<form action="/edit/<%= id %>" method="POST">
+<textarea name = "content" rows = "5"><%= post %></textarea>
+<br/>
+<button type = "Submit">Save changes</button>
+</form>
+
+<a href = "/">Cancel</a>
